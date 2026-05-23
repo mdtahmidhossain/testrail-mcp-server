@@ -1,0 +1,8 @@
+[mcp_servers.testrail]
+command = "pyenv"
+args = ["exec", "python", "-m", "testrail_mcp_server"]
+cwd = "/ABSOLUTE/PATH/TO/testrail-mcp-server"
+startup_timeout_sec = 20
+tool_timeout_sec = 120
+default_tools_approval_mode = "prompt"
+enabled = true
